@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix AEGIS — AI Disaster Response System",
+  "description": "Autonomous AI disaster response and emergency management simulation for Nexus Smart City integrating intelligent agents, UCS, A*, CSP, logical inference, knowledge frames, HTN planning, Bayesian networks, and ID3 learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
